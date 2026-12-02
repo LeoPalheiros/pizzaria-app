@@ -23,7 +23,7 @@ export const products = [
     description: 'Molho de tomate, muçarela de búfala, manjericão fresco e azeite.',
     price: 44.9,
     category: 'pizzas',
-    image: '/images/pizza-2.jpg',
+    image: '/images/pizza-2.png',
     featured: true,
   },
   {
@@ -32,7 +32,7 @@ export const products = [
     description: 'Muçarela, gorgonzola, parmesão e provolone.',
     price: 49.9,
     category: 'pizzas',
-    image: '/images/pizza-3.jpg',
+    image: '/images/pizza-3.png',
     featured: true,
   },
   {
@@ -41,7 +41,7 @@ export const products = [
     description: 'Presunto, ovos, cebola, ervilha, azeitonas e muçarela.',
     price: 47.9,
     category: 'pizzas',
-    image: '/images/pizza-4.jpg',
+    image: '/images/pizza-4.png',
   },
   {
     id: 5,
@@ -49,7 +49,7 @@ export const products = [
     description: 'Frango desfiado, catupiry cremoso, muçarela e orégano.',
     price: 48.9,
     category: 'pizzas',
-    image: '/images/pizza-5.jpg',
+    image: '/images/pizza-5.png',
   },
   {
     id: 6,
@@ -57,7 +57,7 @@ export const products = [
     description: 'Chocolate ao leite derretido, morangos frescos e granulado.',
     price: 46.9,
     category: 'pizzas',
-    image: '/images/pizza-6.jpg',
+    image: '/images/pizza-6.png',
     tag: 'Doce',
   },
   {
